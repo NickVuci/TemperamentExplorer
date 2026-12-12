@@ -1,5 +1,7 @@
 # Temperament App — Music Composition Suite Implementation Plan
 
+> **Platform note (2026-12-12):** this is a component plan under the platform [master plan](https://github.com/NickVuci/IntroToXen/blob/main/PROJECT_GUIDE.md), which makes the XenCore workstation the Studio. Whether the Temperament Lab composer grows into a full composition suite (phases 5–8 here: arrangement, durable projects, export) or sends its pieces to the Studio is a pending decision there; the recommendation is to send them to the Studio. Check that decision before starting phases 5–8. The implemented MVP is unaffected.
+
 Prepared for Nick Vuci · 24 September 2026 &#40;UTC&#41; · Version 1\.1
 
 **Status: Phase 0 PASS\. An MVP covering Phases 1–3, a scale\-degree piano roll, Phase 4 HexBoard step entry and recording \(takes merge into the existing clips, D\-044\), the Phase 9 cue/practice seam and a rhythm game on it \(D\-045\) is implemented \(see A019–A030 and the MVP close record\); Phases 5–8 have not started\.**
